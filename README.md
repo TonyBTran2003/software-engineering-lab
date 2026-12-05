@@ -2,84 +2,109 @@
 
 ## Overview
 
-A hands-on software engineering practice repository dedicated to strengthening my programming fundamentals, problem-solving abilities, and software development skills through realistic engineering challenges.
+A hands-on software engineering training repository designed to simulate real-world software development environments and strengthen my technical skills.
 
-The goal is to become a more independent and proficient software engineer by working with simulated codebases, investigating bugs, implementing features, writing tests, and maintaining existing software.
+Rather than focusing exclusively on isolated coding problems, this repository contains simulated codebases with technical documentation, intentional bugs, feature requests, and engineering tickets. Each project presents challenges similar to those encountered by software engineers working with existing systems.
 
-## Learning Objectives
+## Objectives
 
-- Strengthen programming fundamentals in Python, C, and C++.
-- Develop effective debugging and troubleshooting techniques.
-- Understand and navigate unfamiliar codebases.
+- Strengthen programming fundamentals.
+- Navigate and understand unfamiliar codebases.
+- Identify, reproduce, and resolve software bugs.
 - Implement features based on technical requirements.
-- Write maintainable, readable, and efficient code.
-- Develop unit and integration tests.
-- Practice Git, version control, and code reviews.
-- Improve technical documentation skills.
-- Strengthen software architecture and system design knowledge.
+- Write clean, maintainable, and efficient code.
+- Develop effective testing and debugging techniques.
+- Practice professional software engineering workflows.
+- Build confidence in independent problem-solving.
+
+## Training Roadmap
+
+| Phase | Focus |
+|---|---|
+| 01 | Python Fundamentals and Debugging |
+| 02 | Object-Oriented Programming |
+| 03 | Multi-File Codebases |
+| 04 | Unit Testing and Logging |
+| 05 | APIs and Databases |
+| 06 | C and C++ Programming |
+| 07 | Memory Management |
+| 08 | Concurrency and Multithreading |
+| 09 | System Integration |
+| 10 | Complex Software Systems |
+
+Projects will progressively increase in difficulty, starting with small programs and eventually introducing larger, interconnected software systems.
+
+## Engineering Assignments
+
+Each assignment may contain:
+
+- **Existing Codebase:** Prewritten software that must be understood and maintained.
+- **Documentation:** System descriptions, requirements, and expected behavior.
+- **Bug Tickets (BUG):** Reported software defects requiring investigation and resolution.
+- **Feature Tickets (FEAT):** New functionality that must be designed and implemented.
+- **Refactoring Tickets (REF):** Improvements to code structure, readability, and performance.
+- **Testing Tickets (TEST):** Test coverage, validation, and edge-case handling.
+- **Acceptance Criteria:** Requirements that must be satisfied before a ticket is considered complete.
+
+## Development Workflow
+
+Each assignment follows a simulated professional engineering workflow:
+
+1. Read the technical documentation.
+2. Explore the existing codebase.
+3. Review assigned engineering tickets.
+4. Reproduce and investigate reported issues.
+5. Design and implement solutions.
+6. Test functionality and edge cases.
+7. Submit changes for code review.
+8. Address feedback and commit the final solution.
+
+Solutions are developed independently, with hints provided only when necessary. The emphasis is on understanding the underlying problem rather than simply obtaining a working solution.
 
 ## Repository Structure
 
-| Directory | Focus |
-|---|---|
-| `01-programming-fundamentals/` | Core programming concepts |
-| `02-debugging/` | Identifying and resolving software defects |
-| `03-feature-implementation/` | Implementing new functionality |
-| `04-unit-testing/` | Writing tests and handling edge cases |
-| `05-code-refactoring/` | Improving existing code |
-| `06-code-reviews/` | Reviewing code quality and correctness |
-| `07-system-design/` | Software architecture and design patterns |
-| `08-concurrency/` | Multithreading and asynchronous programming |
-| `09-network-programming/` | Networking, sockets, and communication |
-| `10-embedded-systems/` | Hardware and software integration |
-| `11-real-world-codebases/` | Simulated software engineering projects |
+```text
+software-engineering-lab/
+├── README.md
+└── assignments/
+    └── 001-sensorwatch/
+        ├── README.md
+        ├── sensor.py
+        └── main.py
+```
 
-## Practice Methodology
+Additional assignments will be added as training progresses.
 
-Each exercise may include:
+## Assignment Tracker
 
-- An existing codebase
+| ID | Project | Language | Difficulty |
+|---|---|---|---|
+| 001 | SensorWatch | Python | Beginner |
+
+## Technologies and Skills
+
+- Python
+- C/C++
+- Git and GitHub
+- Linux and WSL
+- Software debugging
+- Object-oriented programming
+- Unit and integration testing
+- Data structures and algorithms
+- Memory management
+- Software architecture
 - Technical documentation
-- Bug reports and issue tickets
-- Feature requirements
-- Acceptance criteria
-- Test cases
-- Expected system behavior
 
-### Development Workflow
+## Purpose
 
-1. Read the documentation and requirements.
-2. Explore and understand the existing codebase.
-3. Reproduce the reported issue or identify the feature requirements.
-4. Investigate the root cause.
-5. Implement a solution.
-6. Write and execute tests.
-7. Review the changes.
-8. Document and commit the solution.
+The purpose of this repository is to bridge the gap between academic programming and professional software engineering.
 
-## Technologies
-
-- **Languages:** Python, C, C++
-- **Version Control:** Git, GitHub
-- **Development Environment:** VS Code, Linux, WSL
-- **Testing:** pytest, unittest, GoogleTest
-- **Debugging:** GDB, logging, VS Code Debugger
-- **Build Tools:** Make, CMake
-
-## Personal Goal
-
-Prepare for professional software engineering environments by developing the ability to independently understand, debug, test, and extend unfamiliar software systems.
-
-The emphasis is not simply on completing exercises, but on understanding why solutions work and developing the engineering habits necessary to contribute effectively to production codebases.
-
-## Progress
-
-This repository is an ongoing learning project. Exercises will gradually increase in complexity as my technical skills improve.
+Through increasingly challenging assignments, I aim to improve my ability to independently investigate problems, understand existing systems, implement reliable solutions, and contribute effectively to production software.
 
 ## Author
 
 **Tony Tran**
 
-M.S. Computer Engineering - San Diego State University
+- M.S. Computer Engineering - San Diego State University
+- B.S. Computer Engineering - University of California, Santa Barbara
 
-B.S. Computer Engineering - University of California, Santa Barbara
